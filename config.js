@@ -288,7 +288,7 @@
         'All Relatives & Friends',
         'R.S.V.P. — Abbi Family, Kapoor Family',
         'Ahuja Family, Manchanda Family, Manocha Family',
-        'मेरी बुआ की शादी में ज़रूर-ज़रूर आना — Tiana & Ahaan',
+        'मेरी बुआ की शादी में ज़रूर-ज़रूर आना — Jiana & Ahaan',
       ],
     },
 
