@@ -273,12 +273,12 @@
     // template folder; the dates are absolute (the editor re-spaces them when
     // the wedding date moves).
     ceremonies: [
-      { name: 'Mehendi', art: 'media/mehendi.webp', date: '2027-01-27', time: '18:00', venue: 'OSR Royal Green Resort, Village Piperchedi, NH-6 Durg Bypass, Durg, Chhattisgarh', mapUrl: '', enabled: true },
-      { name: 'Haldi', art: 'media/haldi.webp', date: '2027-01-28', time: '11:00', venue: 'OSR Royal Green Resort, Village Piperchedi, NH-6 Durg Bypass, Durg, Chhattisgarh', mapUrl: '', enabled: true },
-      { name: 'Sagan', art: 'media/ring_ceremony.webp', date: '2027-01-28', time: '18:00', venue: 'OSR Royal Green Resort, Village Piperchedi, NH-6 Durg Bypass, Durg, Chhattisgarh', mapUrl: '', enabled: true },
-      { name: 'Sangeet', art: 'media/sangeet.webp', date: '2027-01-28', time: '20:00', venue: 'OSR Royal Green Resort, Village Piperchedi, NH-6 Durg Bypass, Durg, Chhattisgarh', mapUrl: '', enabled: true },
-      { name: 'Vivah', art: 'media/vivaah.webp', date: '2027-01-29', time: '20:00', venue: 'OSR Royal Green Resort, Village Piperchedi, NH-6 Durg Bypass, Durg, Chhattisgarh', mapUrl: '', enabled: true },
-      { name: 'Reception', art: 'media/reception.webp', date: '2027-01-29', time: '20:00', venue: 'OSR Royal Green Resort, Village Piperchedi, NH-6 Durg Bypass, Durg, Chhattisgarh', mapUrl: '', enabled: true },
+      { name: 'Mehendi', art: 'media/mehendi.webp', date: '2027-01-27', time: '18:00', venue: '14/4 Priyadarshini Parisar West, Bhilai, Chhattisgarh', mapUrl: 'https://www.google.com/maps/place/10%2F14,+Priyadarsani+Parisar+West,+Bhilai,+Chhattisgarh+490020/data=!4m2!3m1!1s0x3a293cd9db32a577:0x9ba0c5e7b1909ca0?sa=X&ved=1t:242&ictx=111', enabled: true },
+      { name: 'Haldi', art: 'media/haldi.webp', date: '2027-01-28', time: '11:00', venue: 'OSR Royal Green Resort, Durg, Chhattisgarh', mapUrl: 'https://www.google.com/maps/search/?api=1&query=OSR%20Royal%20Green%20Resort%2C%20Village%20Piperchedi%2C%20NH-6%20Durg%20Bypass%2C%20Durg%2C%20Chhattisgarh', enabled: true },
+      { name: 'Sagan', art: 'media/ring_ceremony.webp', date: '2027-01-28', time: '18:00', venue: 'OSR Royal Green Resort, Durg, Chhattisgarh', mapUrl: 'https://www.google.com/maps/search/?api=1&query=OSR%20Royal%20Green%20Resort%2C%20Village%20Piperchedi%2C%20NH-6%20Durg%20Bypass%2C%20Durg%2C%20Chhattisgarh', enabled: true },
+      { name: 'Sangeet', art: 'media/sangeet.webp', date: '2027-01-28', time: '20:00', venue: 'OSR Royal Green Resort, Durg, Chhattisgarh', mapUrl: 'https://www.google.com/maps/search/?api=1&query=OSR%20Royal%20Green%20Resort%2C%20Village%20Piperchedi%2C%20NH-6%20Durg%20Bypass%2C%20Durg%2C%20Chhattisgarh', enabled: true },
+      { name: 'Vivah', art: 'media/vivaah.webp', date: '2027-01-29', time: '20:00', venue: 'OSR Royal Green Resort, Durg, Chhattisgarh', mapUrl: 'https://www.google.com/maps/search/?api=1&query=OSR%20Royal%20Green%20Resort%2C%20Village%20Piperchedi%2C%20NH-6%20Durg%20Bypass%2C%20Durg%2C%20Chhattisgarh', enabled: true },
+      { name: 'Reception', art: 'media/reception.webp', date: '2027-01-29', time: '20:00', venue: 'OSR Royal Green Resort, Durg, Chhattisgarh', mapUrl: 'https://www.google.com/maps/search/?api=1&query=OSR%20Royal%20Green%20Resort%2C%20Village%20Piperchedi%2C%20NH-6%20Durg%20Bypass%2C%20Durg%2C%20Chhattisgarh', enabled: true },
     ],
 
     compliments: {

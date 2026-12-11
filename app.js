@@ -279,3 +279,12 @@
     observer.observe(card);
   });
 })();
+
+// Fallback for embedded webviews that block target="_blank" popups on map pins.
+document.addEventListener('click', function (e) {
+  var a = e.target && e.target.closest && e.target.closest('a.ryc-card__map, a.ry-loc');
+  if (!a || !a.href) return;
+  e.preventDefault();
+  var win = window.open(a.href, '_blank', 'noopener');
+  if (!win) window.location.href = a.href;
+});

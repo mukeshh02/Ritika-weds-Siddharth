@@ -2169,14 +2169,18 @@ body::before {
   display: flex;
   align-items: center;
   gap: 4%;
+  margin: 10% 0 0;
+  padding-top: 2.5%;
+  border-top: max(1px, 0.25cqw) solid rgb(64 8 11 / 0.35);
 }
 
 .ryc-card__venue {
   flex: 1;
   margin: 0;
-  font-size: 4.1cqw;
+  font-size: 2.4cqw;
   font-weight: 500;
-  line-height: 1.2;
+  line-height: 1.25;
+  opacity: 0.88;
 }
 
 /* media/location.svg is the whole button - its outlined square and the pin
@@ -2231,16 +2235,14 @@ body::before {
   align-items: baseline;
   justify-content: space-between;
   gap: 4%;
-  margin: 4% 0 0;
-  padding-top: 4%;
-  border-top: max(1px, 0.25cqw) solid rgb(64 8 11 / 0.35);
-  font-size: 4.6cqw;
+  margin: 0;
+  font-size: 5.4cqw;
   font-weight: 500;
 }
 
 .ryc-card__time {
-  font-size: 3cqw;
-  opacity: 0.8;
+  font-size: 3.8cqw;
+  opacity: 0.88;
 }
 
 /* Each card rises into place the first time it is reached, the way the
